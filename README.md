@@ -28,5 +28,5 @@ npm run dev
 
 ## Subir a Vercel
 
-Sube esta carpeta completa a GitHub y conecta el repositorio en Vercel.
+Sube esta carpeta completa a GitHub y conecta el repositorio en Vercel. ok
 
